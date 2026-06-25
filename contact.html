@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Thais</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio.css">
+  <script>(function(){var p=new URLSearchParams(location.search).get('theme'),t=p||localStorage.getItem('theme')||'dark';localStorage.setItem('theme',t);if(t==='light')document.documentElement.classList.add('light-theme');}());</script>
+</head>
+<body>
+
+<div id="glow"></div>
+
+<nav>
+  <a href="index.html" class="logo">TC.</a>
+  <ul class="nav-links">
+    <li><a href="index.html#work">Work</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+  <div class="theme-switcher">
+  <button class="ts-toggle" id="ts-toggle" aria-label="Toggle theme" data-tooltip="Switch to light mode">
+      <svg class="ts-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      <svg class="ts-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<header class="page-header">
+  <div class="container">
+    <div class="page-header-inner reveal">
+      <div class="sec-tag">Contact</div>
+      <h1 class="page-title">
+        Let's work<br><em>together.</em>
+      </h1>
+    </div>
+  </div>
+</header>
+
+<!-- CONTACT BODY -->
+<div class="contact-body">
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- left: form -->
+      <form class="contact-form reveal" id="contact-form" action="https://formspree.io/f/thais90correia@gmail.com" method="POST">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Name <span class="form-required">*</span></label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-field">
+            <label for="company">Company <span class="form-optional">(optional)</span></label>
+            <input type="text" id="company" name="company" placeholder="Where you work">
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="message">Message <span class="form-required">*</span></label>
+          <textarea id="message" name="message" rows="6" placeholder="Tell me about your project or just say hi." required></textarea>
+        </div>
+        <button type="submit" class="btn-fill" id="form-submit">Send message</button>
+        <p class="form-success" id="form-success">Message sent — I'll get back to you soon.</p>
+      </form>
+
+      <!-- right: connect -->
+      <div class="contact-connect reveal">
+        <div class="sec-tag">Connect</div>
+        <div class="socials" style="margin-top:16px;">
+          <a href="https://www.linkedin.com/in/thais-correia-aquino/" class="social" target="_blank" rel="noopener noreferrer">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z"/></svg>
+            LinkedIn
+          </a>
+          <button class="social" id="copy-email" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span id="copy-label">Copy email address</span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="foot-inner">
+      <div>
+        <div class="foot-logo">Thais Correia</div>
+        <div class="foot-meta">UX Researcher / Designer · Berlin, Germany</div>
+        <div class="foot-meta" style="margin-top:3px">© 2026 Thais Correia. All rights reserved.</div>
+        <div class="foot-meta built-inner" style="margin-top:12px">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          Designed &amp; built by <strong>Thais Correia</strong> with <strong>Claude Code</strong> by Anthropic
+        </div>
+      </div>
+      <div class="foot-r">
+        <div class="foot-cta">Have a project in mind?</div>
+        <a href="mailto:thais90correia@gmail.com" class="foot-email">thais90correia@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const glow = document.getElementById('glow');
+  document.addEventListener('mousemove', e => {
+    glow.style.left = e.clientX + 'px';
+    glow.style.top  = e.clientY + 'px';
+  });
+  function setTheme(t) {
+    localStorage.setItem('theme', t);
+    if (t === 'light') document.documentElement.classList.add('light-theme');
+    else document.documentElement.classList.remove('light-theme');
+    var btn = document.getElementById('ts-toggle');
+    if (btn) btn.dataset.tooltip = t === 'light' ? 'Switch to dark mode' : 'Switch to light mode';
+    document.querySelectorAll('a[href]').forEach(a => {
+      try {
+        var u = new URL(a.href);
+        if (u.pathname.endsWith('.html')) { u.searchParams.set('theme', t); a.href = u.href; }
+      } catch(e) {}
+    });
+  }
+  document.getElementById('ts-toggle').addEventListener('click', () => {
+    setTheme(document.documentElement.classList.contains('light-theme') ? 'dark' : 'light');
+  });
+  setTheme(localStorage.getItem('theme') || 'dark');
+
+  document.getElementById('copy-email').addEventListener('click', () => {
+    navigator.clipboard.writeText('thais90correia@gmail.com').then(() => {
+      const label = document.getElementById('copy-label');
+      label.textContent = 'Copied!';
+      setTimeout(() => label.textContent = 'Copy email address', 2000);
+    });
+  });
+
+  document.getElementById('contact-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = document.getElementById('form-submit');
+    btn.textContent = 'Sending…';
+    btn.disabled = true;
+    const res = await fetch(e.target.action, { method: 'POST', body: new FormData(e.target), headers: { Accept: 'application/json' } });
+    if (res.ok) {
+      e.target.reset();
+      document.getElementById('form-success').style.display = 'block';
+      btn.textContent = 'Sent!';
+    } else {
+      btn.textContent = 'Send message';
+      btn.disabled = false;
+    }
+  });
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.07, rootMargin: '0px 0px -32px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>

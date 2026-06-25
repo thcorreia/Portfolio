@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unified Import Experience — SAP Signavio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio.css">
+  <script>(function(){var p=new URLSearchParams(location.search).get('theme'),t=p||localStorage.getItem('theme')||'dark';localStorage.setItem('theme',t);if(t==='light')document.documentElement.classList.add('light-theme');}());</script>
+</head>
+<body>
+
+<div id="glow"></div>
+
+<nav>
+  <a href="index.html" class="logo">TC.</a>
+  <ul class="nav-links">
+    <li><a href="index.html#work">Work</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="theme-switcher">
+  <button class="ts-toggle" id="ts-toggle" aria-label="Toggle theme" data-tooltip="Switch to light mode">
+      <svg class="ts-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      <svg class="ts-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="container">
+  <div class="breadcrumb">
+    <a href="index.html">Home</a>
+    <span>›</span>
+    <a href="index.html#work">Work</a>
+    <span>›</span>
+    <span style="color:var(--text-2)">Unified Import — SAP Signavio</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="proj-hero">
+  <div class="container">
+    <div class="proj-meta-row reveal">
+      <span class="proj-tag">UX Research</span>
+      <span class="proj-tag">Product Design</span>
+      <span class="proj-tag">Enterprise</span>
+      <span class="proj-year">Jan – Jun 2024</span>
+    </div>
+    <h1 class="proj-title reveal">
+      Creating a <em>unified import</em><br>experience
+    </h1>
+    <p class="proj-lead reveal">
+      SAP Signavio is a software suite designed to design, analyse, and improve business processes and manage process changes. This project is a component of a larger revitalisation strategy — rebuilding the import flows across the entire suite from the ground up.
+    </p>
+    <div class="info-grid reveal">
+      <div class="info-card">
+        <div class="info-label">Company</div>
+        <div class="info-value">SAP Signavio</div>
+      </div>
+      <div class="info-card">
+        <div class="info-label">Duration</div>
+        <div class="info-value">6 Months</div>
+        <div class="info-sub">Jan – Jun 2024</div>
+      </div>
+      <div class="info-card">
+        <div class="info-label">My Role</div>
+        <div class="info-value">UX Researcher</div>
+        <div class="info-sub">& Designer</div>
+      </div>
+      <div class="info-card">
+        <div class="info-label">Tools</div>
+        <div class="info-value">Figma · Miro · Mural</div>
+      </div>
+    </div>
+    <img src="Import/Importcover.png" alt="Unified Import Experience Cover" class="reveal" style="width:100%; border-radius:var(--r); margin-top:40px; display:block;">
+  </div>
+</section>
+
+<section>
+  <div class="container">
+
+    <!-- OVERVIEW -->
+    <div class="proj-section">
+      <div class="proj-section-inner reveal">
+        <div class="proj-section-label">Overview</div>
+        <div class="proj-section-body">
+
+          <h2 class="proj-h2">The problem</h2>
+          <div class="problem-list" style="padding-bottom:80px;">
+            <div class="problem-item">
+              <div class="problem-circle">01</div>
+              <div class="problem-title">Design Inconsistency</div>
+              <p class="problem-desc">The current import flow lacks design consistency, is outdated, and does not support further product development.</p>
+            </div>
+            <div class="problem-item">
+              <div class="problem-circle">02</div>
+              <div class="problem-title">No Auto-Recognition</div>
+              <p class="problem-desc">The system requires manual file type selection — users must choose between PDF, BPMN, SVG themselves.</p>
+            </div>
+            <div class="problem-item">
+              <div class="problem-circle">03</div>
+              <div class="problem-title">No Preview</div>
+              <p class="problem-desc">Users have no visibility into what they are importing before confirming the action.</p>
+            </div>
+            <div class="problem-item">
+              <div class="problem-circle">04</div>
+              <div class="problem-title">No Duplicate Detection</div>
+              <p class="problem-desc">The system fails to alert users of duplicate information already present in the workspace.</p>
+            </div>
+          </div>
+
+          <div class="sub-section">
+            <h2 class="proj-h2">Project goal</h2>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:16px;">
+
+              <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:14px;">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/><path d="M22 2L11 13M22 2l-5 0M22 2l0 5"/></svg>
+                <p class="proj-p">Identify and establish a <strong>common understanding</strong> of import flows across the Suite.</p>
+              </div>
+
+              <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:14px;">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/><path d="M22 2L11 13M22 2l-5 0M22 2l0 5"/></svg>
+                <p class="proj-p">Develop a <strong>consistent and scalable import pattern</strong> that can be implemented throughout the entire Suite.</p>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- RESEARCH -->
+    <div class="proj-section">
+      <div class="proj-section-inner reveal">
+        <div class="proj-section-label">Research</div>
+        <div class="proj-section-body">
+
+          <div style="padding-bottom:80px;">
+            <h2 class="proj-h2">Mapping import flows across the Suite</h2>
+            <p class="proj-p" style="margin-top:18px;">
+              The research aimed to map and collect relevant information from the Suite's import flows and their design patterns — highlighting common and unique aspects across products. The findings guided the design and ensured all problems and user needs were addressed.
+            </p>
+            <p class="proj-p" style="margin-top:18px;">
+              The research request was broad and general. To address its ambiguity, multiple <strong>stakeholder sessions</strong> were scheduled to clarify goals, deliverables, and expectations before shaping the research project.
+            </p>
+          </div>
+
+          <div class="sub-section">
+            <h3 class="proj-h3">Interviews</h3>
+            <p class="proj-p">
+              An interview guide was crafted to examine import flows, map use cases, identify pain points, and gather suggestions. <strong>8 interviews</strong> were conducted with <strong>15 professionals</strong> — consultants, product owners, and designers — covering <strong>13 import flows</strong> across <strong>4 Suite products</strong>. Design documentation with screenshots of all import flows was compiled to facilitate further design comparisons.
+            </p>
+          </div>
+
+          <div class="sub-section">
+            <h3 class="proj-h3">User Flow Mapping</h3>
+            <p class="proj-p">
+              The similarities and differences between import flows were mapped. A user flow from each product was created, then a <strong>unified user flow</strong> was built that encompasses all the steps — effectively addressing all user requirements for the import function.
+            </p>
+            <div class="fd-wrap">
+              <div class="fd-section-title">Import</div>
+              <div class="fd-rows">
+
+                <div class="fd-row">
+                  <div class="fd-label">Import SGX file</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-start">Start/<br>Trigger</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">Upload file<small>(Single / Multiple files)</small></div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step hi">Customise file</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">File imported</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step check">Check Import Status/History</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-end">End</div>
+                </div>
+
+                <div class="fd-row">
+                  <div class="fd-label">Import BPMN 2.0 XML file</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-start">Start/<br>Trigger</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">Upload file</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">File imported</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-end">End</div>
+                </div>
+
+                <div class="fd-row">
+                  <div class="fd-label">Import APQC .xlsx file</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-start">Start/<br>Trigger</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">Upload file</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">File imported</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-end">End</div>
+                </div>
+
+                <div class="fd-row">
+                  <div class="fd-label">Import .vsdx file (Visio)</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-start">Start/<br>Trigger</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">Upload file</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">File imported</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-end">End</div>
+                </div>
+
+                <div class="fd-row">
+                  <div class="fd-label">Import .AML file ARIS markup</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-start">Start/<br>Trigger</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">Upload file</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">File imported</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-end">End</div>
+                </div>
+
+                <div class="fd-row">
+                  <div class="fd-label">Import picture file</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-start">Start/<br>Trigger</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">Upload file</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step hi">Save file to a folder</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">File imported</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-end">End</div>
+                </div>
+
+                <div class="fd-row">
+                  <div class="fd-label">Import Diagram translations</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-start">Start/<br>Trigger</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">Upload file<small>(Singular / multiple files)</small></div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">File imported</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-end">End</div>
+                </div>
+
+              </div>
+
+              <div class="fd-section-title fd-section-title-sm">Representation import steps mapped in SPM</div>
+              <div class="fd-rows">
+
+                <div class="fd-row">
+                  <div class="fd-label">Main Import Flow SPM</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-start">Start/<br>Trigger</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">Upload file</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">File imported</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-end">End</div>
+                </div>
+
+                <div class="fd-row">
+                  <div class="fd-label">Import SGX file</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-start">Start/<br>Trigger</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">Upload file<small>(Single / Multiple files)</small></div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step hi">Customise file</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step">File imported</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-step check">Check Import Status/History</div>
+                  <div class="fd-arr">→</div>
+                  <div class="fd-end">End</div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="sub-section" style="padding-top:60px;">
+            <h3 class="proj-h3">Identify Patterns</h3>
+            <p class="proj-p">
+              The results were aggregated into common themes — such as <strong>access rights, customisation, and mapping</strong> — which were used to create a shared pattern framework for the future solution.
+            </p>
+            <div class="pattern-cards">
+
+              <div class="pattern-card pc-blue">
+                <div class="pattern-card-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="18" rx="1"/><rect x="14" y="3" width="7" height="18" rx="1"/></svg>
+                </div>
+                <div class="pattern-card-title">Mapping</div>
+                <p class="pattern-card-desc">This involves processes where the user is required to import or export columns. The associated file formats are predominantly CSV and Excel.</p>
+              </div>
+
+              <div class="pattern-card pc-purple">
+                <div class="pattern-card-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4m-4.93-7.07-2.83 2.83M7.76 16.24l-2.83 2.83m0-14.14 2.83 2.83m8.48 8.48 2.83 2.83"/></svg>
+                </div>
+                <div class="pattern-card-title">Customization</div>
+                <p class="pattern-card-desc">This is primarily linked to workflows that involve exporting to PDFs. It empowers users to enhance the output by adding data, altering colors, adjusting size, and more.</p>
+              </div>
+
+              <div class="pattern-card pc-teal">
+                <div class="pattern-card-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+                </div>
+                <div class="pattern-card-title">Filtering</div>
+                <p class="pattern-card-desc">Present in the export flows, mainly used to filter data from columns, language, and diagram version and revision.</p>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- PROBLEM DEFINITION -->
+    <div class="proj-section" style="padding-bottom:80px;">
+      <div class="proj-section-inner reveal">
+        <div class="proj-section-label">Problem Definition</div>
+        <div class="proj-section-body">
+          <div class="pullquote">
+            <div style="font-size:19px; font-weight:700; letter-spacing:-.02em; margin-bottom:14px;">Defining the core challenge</div>
+            <p>The design of import flows in Suite products is inconsistent, which complicates future product development. To support future product strategy — including <strong>AI implementation</strong> — there is a need for unified and scalable design patterns.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MVP SCOPE -->
+    <div class="proj-section" style="padding-bottom:80px;">
+      <div class="proj-section-inner reveal">
+        <div class="proj-section-label">MVP Scope</div>
+        <div class="proj-section-body">
+          <h2 class="proj-h2">What we committed to building first</h2>
+          <div class="scope-list">
+            <div class="scope-item">
+              <div class="scope-check">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+              </div>
+              Import a single BPMN file
+            </div>
+            <div class="scope-item">
+              <div class="scope-check">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+              </div>
+              Preview before confirming import
+            </div>
+            <div class="scope-item">
+              <div class="scope-check">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+              </div>
+              Visualisation of dictionary entries
+            </div>
+            <div class="scope-item">
+              <div class="scope-check">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+              </div>
+              Shows duplicates — diagrams &amp; entries
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TEAM ALIGNMENT -->
+    <div class="proj-section" style="padding-bottom:80px;">
+      <div class="proj-section-inner reveal">
+        <div class="proj-section-label">Team Alignment</div>
+        <div class="proj-section-body">
+          <h2 class="proj-h2">Workshop to align on the design direction</h2>
+          <p class="proj-p">
+            With both considerations in mind — being scalable and compatible with the future strategy — we organised a <strong>workshop with the team</strong> to determine the best design solution. It was decided that the solution should be tangible enough to be implemented within the next year, and one flow should be developed and validated with customers first. After validation, the pattern could be scaled to other products.
+          </p>
+          <img src="Import/ImportTeamAlignment.png" alt="Team Alignment Workshop" style="width:100%; border-radius:var(--r); border:1px solid var(--border);">
+        </div>
+      </div>
+    </div>
+
+    <!-- DESIGN PROCESS -->
+    <div class="proj-section" style="padding-bottom:80px;">
+      <div class="proj-section-inner reveal">
+        <div class="proj-section-label">Design Process</div>
+        <div class="proj-section-body">
+          <div class="sub-section" style="border-top:none; padding-top:0;">
+            <h2 class="proj-h2">Design requirements</h2>
+            <p class="proj-p">
+              The solution should represent the most commonly used flow in the Suite: <strong>importing a single BPMN process file</strong>.
+            </p>
+          </div>
+
+          <div style="text-align:center; padding: 48px 0 32px; border-top: 1px solid var(--border);">
+            <span style="font-size:24px; font-weight:700; letter-spacing:-.02em; color:var(--accent);">&gt;&gt; From references to refined wireframes &lt;&lt;</span>
+          </div>
+
+          <div class="sub-section">
+            <h3 class="proj-h3">References</h3>
+            <p class="proj-p">
+              The design phase began by collecting UX references from other products. I studied patterns from established products such as <strong>Microsoft</strong> and direct competitors to identify best practices and inform our approach.
+            </p>
+            <img src="Import/ImportReferences.png" alt="Design References" style="width:100%; border-radius:var(--r); border:1px solid var(--border);">
+          </div>
+
+          <div class="sub-section" style="padding-bottom:0;">
+            <h3 class="proj-h3">Ideation</h3>
+            <p class="proj-p">
+              I created basic wireframes, then refined them through <strong>multiple sessions with the product team</strong> to address technical complexity and feasibility. All iterations were carefully scoped against the alignments and restrictions agreed with the team.
+            </p>
+            <img src="Import/ImportLowFidelity.png" alt="Low Fidelity Wireframes" style="width:100%; border-radius:var(--r); border:1px solid var(--border);">
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- USABILITY TEST -->
+    <div class="proj-section">
+      <div class="proj-section-inner reveal">
+        <div class="proj-section-label">Usability Test</div>
+        <div class="proj-section-body">
+          <h2 class="proj-h2">Validating with internals, then with customers</h2>
+          <p class="proj-p">
+            As a team, we agreed to develop high-fidelity wireframes and validate them in two rounds — first with internal consultants, then with real customers. I was responsible for creating the usability test, conducting all sessions, and collecting <strong>UMUX-LITE metrics</strong> — a streamlined version of the System Usability Scale (SUS) — to gather quantifiable user feedback.
+          </p>
+          <img src="Import/importUsabilityTest.png" alt="Usability Test" style="width:100%; border-radius:var(--r); border:1px solid var(--border);">
+        </div>
+      </div>
+    </div>
+
+    <!-- DESIGN DECISIONS -->
+    <div class="proj-section">
+      <div class="proj-section-inner reveal">
+        <div class="proj-section-label">Design Decisions</div>
+        <div class="proj-section-body">
+          <h2 class="proj-h2">Key decisions that shaped the solution</h2>
+
+          <div class="decision-list">
+
+            <div class="decision-row">
+              <div class="decision-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></svg>
+              </div>
+              <div class="decision-body">
+                <div class="decision-title">Centralised Import</div>
+                <div class="decision-desc">As a suite product, the proposal was to centralise all import files into a <strong>single system</strong> and adopt a file-format-agnostic method. The system automatically detects import types based on the uploaded file format — BPMN XML, Visio, Excel, etc.</div>
+              </div>
+            </div>
+
+            <div class="decision-row">
+              <div class="decision-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><path d="M12 3v10m0 0l-3-3m3 3l3-3"/><rect x="4" y="17" width="16" height="4" rx="1"/></svg>
+              </div>
+              <div class="decision-body">
+                <div class="decision-title">Drag and Drop</div>
+                <div class="decision-desc">Enhanced user experience by integrating <strong>drag-and-drop functionality</strong>, reducing friction in the file upload step and aligning with familiar mental models users already have from other tools.</div>
+              </div>
+            </div>
+
+            <div class="decision-row">
+              <div class="decision-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+              </div>
+              <div class="decision-body">
+                <div class="decision-title">Preview</div>
+                <div class="decision-desc">Users can <strong>preview imported diagrams</strong> and see the objects attached to them through a structured table — giving full visibility before committing to the import.</div>
+                <img src="Import/importDesign1.png" alt="Preview Design" style="width:100%; border-radius:var(--r); border:1px solid var(--border); margin-top:8px;">
+              </div>
+            </div>
+
+            <div class="decision-row">
+              <div class="decision-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18"/></svg>
+              </div>
+              <div class="decision-body">
+                <div class="decision-title">Unified Dialog Modal</div>
+                <div class="decision-desc">I developed a <strong>standardised Dialog Modal</strong> design for suite-wide use, with adaptable features suitable for various file formats — ensuring consistency while remaining flexible enough for future expansion.</div>
+                <img src="Import/importDesign2.png" alt="Unified Dialog Modal" style="width:100%; border-radius:var(--r); border:1px solid var(--border); margin-top:8px;">
+              </div>
+            </div>
+
+            <div class="decision-row">
+              <div class="decision-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><path d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+              </div>
+              <div class="decision-body">
+                <div class="decision-title">Shows Duplicates</div>
+                <div class="decision-desc">Users can view which diagrams and objects being imported <strong>already exist in the workspace</strong>. Due to access rights, users cannot update objects during import — but this is a clear consideration for future implementation.</div>
+                <img src="Import/ImportDesign3.png" alt="Shows Duplicates" style="width:100%; border-radius:var(--r); border:1px solid var(--border); margin-top:8px;">
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- NEXT STEPS -->
+    <div class="proj-section" style="padding-bottom:80px;">
+      <div class="proj-section-inner reveal">
+        <div class="proj-section-label">Next Steps</div>
+        <div class="proj-section-body">
+          <h2 class="proj-h2">What comes after</h2>
+          <p class="proj-p">
+            I got another position at the company, and I leave the project shortly after the usability tests were completed. The next steps that I consider for that project is to iterate the designs accordingly to the feedback collected. Due the complexity of that project, more rounds of usability test probably would be required to finalise and polish the concept and send to development. After releasing the feature and having the ability to analyze quantitative and qualitative data to understand user behavior, here are some possible improvements:
+          </p>
+          <div class="steps-list">
+            <div class="step-item">
+              <div class="step-badge">1</div>
+              <div>
+                <div class="step-title">Allow bulk import</div>
+                <div class="step-desc">Extend the MVP's single-file import to support multiple files simultaneously, reducing repetitive actions for power users.</div>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-badge">2</div>
+              <div>
+                <div class="step-title">Internal benchmark study</div>
+                <div class="step-desc">Collect and compare data year over year about usage of this flow to track the real-world impact of the new design over time.</div>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-badge">3</div>
+              <div>
+                <div class="step-title">Scale to remaining products</div>
+                <div class="step-desc">Prioritise the next products and import flows to implement the unified pattern, systematically covering the full Suite.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="container">
+    <div class="foot-inner foot-inner--center">
+      <div>
+        <div class="foot-logo">Thais Correia</div>
+        <div class="foot-meta">UX Researcher / Designer · Berlin, Germany</div>
+        <div class="foot-meta" style="margin-top:3px">© 2026 Thais Correia. All rights reserved.</div>
+      </div>
+      <div class="foot-r">
+        <div class="foot-cta">Have a project in mind?</div>
+        <a href="mailto:thais90correia@gmail.com" class="foot-email">thais90correia@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const glow = document.getElementById('glow');
+  document.addEventListener('mousemove', e => {
+    glow.style.left = e.clientX + 'px';
+    glow.style.top  = e.clientY + 'px';
+  });
+  function setTheme(t) {
+    localStorage.setItem('theme', t);
+    if (t === 'light') document.documentElement.classList.add('light-theme');
+    else document.documentElement.classList.remove('light-theme');
+    var btn = document.getElementById('ts-toggle');
+    if (btn) btn.dataset.tooltip = t === 'light' ? 'Switch to dark mode' : 'Switch to light mode';
+    document.querySelectorAll('a[href]').forEach(a => {
+      try {
+        var u = new URL(a.href);
+        if (u.pathname.endsWith('.html')) { u.searchParams.set('theme', t); a.href = u.href; }
+      } catch(e) {}
+    });
+  }
+  document.getElementById('ts-toggle').addEventListener('click', () => {
+    setTheme(document.documentElement.classList.contains('light-theme') ? 'dark' : 'light');
+  });
+  setTheme(localStorage.getItem('theme') || 'dark');
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.06, rootMargin: '0px 0px -24px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  window.addEventListener('pageshow', e => {
+    if (e.persisted) {
+      if (localStorage.getItem('theme') === 'light') document.documentElement.classList.add('light-theme');
+      else document.documentElement.classList.remove('light-theme');
+    }
+  });
+</script>
+</body>
+</html>

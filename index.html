@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thais Correia — UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio.css">
+  <script>(function(){var p=new URLSearchParams(location.search).get('theme'),t=p||localStorage.getItem('theme')||'dark';localStorage.setItem('theme',t);if(t==='light')document.documentElement.classList.add('light-theme');}());</script>
+</head>
+<body>
+
+<div id="glow"></div>
+
+<nav>
+  <a href="index.html" class="logo">TC.</a>
+  <ul class="nav-links">
+    <li><a href="#work" class="active">Work</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="theme-switcher">
+  <button class="ts-toggle" id="ts-toggle" aria-label="Toggle theme" data-tooltip="Switch to light mode">
+      <svg class="ts-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      <svg class="ts-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="badge">UX Researcher & Designer</div>
+        <h1 class="hero-title">
+          Designing B2B<br>software that works<br>for people <em>& AI.</em>
+        </h1>
+        <p class="hero-desc">
+          I'm a UX researcher and designer with a focus on complex enterprise software and AI-powered tools, from suite-wide patterns to AI agent experiences.
+        </p>
+        <div class="actions">
+          <a href="#work" class="btn-fill">See my work</a>
+          <a href="about.html" class="btn-ghost">About me →</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-img-wrap">
+          <img src="profile.jpg" alt="Alex Kim">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-cue" aria-hidden="true">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+    Scroll
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div>
+        <div class="sec-tag">Selected Work</div>
+        <h2 class="sec-title">Projects that<br>move the needle.</h2>
+      </div>
+    </div>
+
+    <div class="bento">
+
+      <a href="Portfolio-AI-Agent.html" class="card reveal" style="--d:.05s">
+        <div class="card-img">
+          <img src="AI_Cover_Agent.jpg" alt="AI Agent Tool">
+          <div class="card-veil"></div>
+        </div>
+        <div class="card-body">
+          <div class="tags"><span class="tag">UX Research</span><span class="tag">AI</span><span class="tag">2025</span></div>
+          <div class="card-title">
+            Prioritising a feature in an AI Agent tool
+            <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+          </div>
+          <p class="card-desc">Feature prioritisation research for SAP Build Joule Studio — defining what to build first in a brand new AI agent product.</p>
+        </div>
+      </a>
+
+      <a href="Portfolio-Import.html" class="card reveal" style="--d:.10s">
+        <div class="card-img" style="background-image:url('CoverImport.png'); background-size:cover; background-position:center;">
+          <div class="card-veil"></div>
+        </div>
+        <div class="card-body">
+          <div class="tags"><span class="tag">UX Research</span><span class="tag">Enterprise</span><span class="tag">2024</span></div>
+          <div class="card-title">
+            Creating a unified import experience
+            <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+          </div>
+          <p class="card-desc">Designing a consistent, scalable import pattern across 4 SAP Signavio suite products — from fragmented flows to a single unified system.</p>
+        </div>
+      </a>
+
+      <a href="Portfolio-Redesign-Old-Capability.html" class="card reveal" style="--d:.15s">
+        <div class="card-img">
+          <img src="Cover_SAPSignavio.jpg" alt="Product X Redesign">
+          <div class="card-veil"></div>
+        </div>
+        <div class="card-body">
+          <div class="tags"><span class="tag">UX Research</span><span class="tag">Product Design</span><span class="tag">2024</span></div>
+          <div class="card-title">
+            Redesigning the oldest capability in a suite product
+            <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+          </div>
+          <p class="card-desc">Research and redesign of a decade-old tool at SAP Signavio — moving a catastrophic severity flow to one where all users completed tasks without guidance.</p>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER / CONTACT -->
+<footer id="contact">
+  <div class="container">
+    <div class="foot-inner">
+      <div>
+        <div class="foot-logo">Thais Correia</div>
+        <div class="foot-meta">UX Researcher / Designer · Berlin, Germany</div>
+        <div class="foot-meta" style="margin-top:3px">© 2026 Thais Correia. All rights reserved.</div>
+        <div class="foot-meta built-inner" style="margin-top:12px">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          Designed &amp; built by <strong>Thais Correia</strong> with <strong>Claude Code</strong> by Anthropic
+        </div>
+      </div>
+      <div class="foot-r">
+        <div class="foot-cta">Have a project in mind?</div>
+        <a href="mailto:thais90correia@gmail.com" class="foot-email">thais90correia@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const glow = document.getElementById('glow');
+  document.addEventListener('mousemove', e => {
+    glow.style.left = e.clientX + 'px';
+    glow.style.top  = e.clientY + 'px';
+  });
+
+  function setTheme(t) {
+    localStorage.setItem('theme', t);
+    if (t === 'light') document.documentElement.classList.add('light-theme');
+    else document.documentElement.classList.remove('light-theme');
+    var btn = document.getElementById('ts-toggle');
+    if (btn) btn.dataset.tooltip = t === 'light' ? 'Switch to dark mode' : 'Switch to light mode';
+    document.querySelectorAll('a[href]').forEach(a => {
+      try {
+        var u = new URL(a.href);
+        if (u.pathname.endsWith('.html')) { u.searchParams.set('theme', t); a.href = u.href; }
+      } catch(e) {}
+    });
+  }
+  document.getElementById('ts-toggle').addEventListener('click', () => {
+    setTheme(document.documentElement.classList.contains('light-theme') ? 'dark' : 'light');
+  });
+  setTheme(localStorage.getItem('theme') || 'dark');
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const d = e.target.style.getPropertyValue('--d') || '0s';
+        e.target.style.transitionDelay = d;
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.07, rootMargin: '0px 0px -32px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  window.addEventListener('pageshow', e => {
+    if (e.persisted) {
+      if (localStorage.getItem('theme') === 'light') document.documentElement.classList.add('light-theme');
+      else document.documentElement.classList.remove('light-theme');
+    }
+  });
+</script>
+</body>
+</html>
